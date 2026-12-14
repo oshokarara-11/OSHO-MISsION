@@ -1,0 +1,10 @@
+{
+  "name": "Osho Help",
+  "short_name": "Osho Help",
+  "id": "osho-help",
+  "description": "Help for people who need daily routine and wellness guidance",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
